@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px 10px;
+}
+
+.container{
+    width: 100%;
+    max-width: 520px;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+h1{
+    font-size: 26px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.input-container{
+    width: 100%;
+    text-align: center;
+}
+
+.input-container input[type="text"]{
+    width: 68%;
+    padding: 12px;
+    font-size: 15px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+    background: #f8fafc;
+}
+
+.input-container input[type="text"]:focus{
+    border-color: #3b82f6;
+    background: #fff;
+}
+
+.input-container input[type="button"]{
+    padding: 12px 26px;
+    border: none;
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.input-container input[type="button"]:hover{
+    background-color: #2563eb;
+}
+
+ul{
+    width: 100%;
+    margin-top: 22px;
+}
+
+ul li{
+    list-style-type: none;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.3s;
+}
+
+ul li:hover{
+    background: #f1f5f9;
+}
+
+ul li p{
+    flex-grow: 1;
+    font-size: 15px;
+    color: #334155;
+}
+
+.btn{
+    border: none;
+    background: none;
+    font-size: 14px;
+    padding: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.editBtn{
+    color: #2563eb;
+}
+
+.editBtn:hover{
+    color: #1e40af;
+}
+
+.deleteBtn{
+    color: #ef4444;
+}
+
+.deleteBtn:hover{
+    color: #b91c1c;
+}
